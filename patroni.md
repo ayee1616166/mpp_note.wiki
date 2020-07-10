@@ -2,8 +2,10 @@
 
 
 # 参考
+```
 https://www.opsdash.com/blog/postgres-getting-started-patroni.html
 https://www.postgresql.org/docs/10/static/runtime-config-replication.html
+```
 
 # 必须组件安装
 ```
