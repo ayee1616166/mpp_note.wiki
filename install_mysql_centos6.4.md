@@ -53,11 +53,11 @@ mysql-libs.x86_64                5.1.66-2.el6_3  @anaconda-CentOS-201303020151.x
 
 # 获取下载源
 ```
-># sudo wget -i -c https://dev.mysql.com/get/mysql57-community-release-el6-11.noarch.rpm   #适配centos 6.X
+># sudo wget -i -c https://dev.mysql.com/get/mysql57-community-release-el6-11.noarch.rpm     #适配centos 6.X
 ##># sudo wget -i -c http://dev.mysql.com/get/mysql57-community-release-el7-10.noarch.rpm    #适配centos 7.X
 
 ># sudo yum clean all
-># sudo yum -y install mysql57-community-release-el6-11.noarch.rpm      #适配centos 6.X
+># sudo yum -y install mysql57-community-release-el6-11.noarch.rpm         #适配centos 6.X
 ##># sudo yum -y install mysql57-community-release-el7-10.noarch.rpm       #适配centos 7.X
 ```
 	
