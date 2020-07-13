@@ -3,7 +3,8 @@
   - [鸟哥的Linux私房菜](http://cn.linux.vbird.org/linux_basic/linux_basic.php)<br />
   - [RHEL_7.3_安装指南](https://linux.cn/article-8048-1.html)<br />
   - [Linux_parted_划分磁盘](https://github.com/ayee1616166/mpp_note/wiki/Linux_parted_划分磁盘)<br />
-  - [bash-4.2问题修复步骤](https://github.com/ayee1616166/mpp_note/wiki/linux-【bash-4.2-$】问题修复步骤)
+  - [bash-4.2问题修复步骤](https://github.com/ayee1616166/mpp_note/wiki/linux-【bash-4.2-$】问题修复步骤)<br />
+  - [upgrade_gcc_centos6.8](https://github.com/ayee1616166/mpp_note/wiki/upgrade_gcc_centos6.8)
 - Greenplum
   - [Greenplum开源文档](https://gp-docs-cn.github.io/docs/)
   - [Greenplum管理员手册(陈淼著)](https://github.com/ayee1616166/mpp_note/blob/master/books/Greenplum4.2.2管理员指南-2015修订版.pdf)
