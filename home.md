@@ -4,6 +4,16 @@
   - [RHEL_7.3_安装指南](https://linux.cn/article-8048-1.html)<br />
   - [Linux_parted_划分磁盘](https://github.com/ayee1616166/mpp_note/wiki/Linux_parted_划分磁盘)<br />
   - [bash-4.2问题修复步骤](https://github.com/ayee1616166/mpp_note/wiki/linux-【bash-4.2-$】问题修复步骤)
-- [Postgresql](https://github.com/ayee1616166/mpp_note/wiki/Postgresql) <br />
+- Greenplum
+  - [Greenplum开源文档](https://gp-docs-cn.github.io/docs/)
+  - [Greenplum管理员手册(陈淼著)](https://github.com/ayee1616166/mpp_note/blob/master/books/Greenplum4.2.2管理员指南-2015修订版.pdf)
+  - [Greenplum对应的postgres下载地址](https://ftp.postgresql.org/pub/source)
+  - [Greenplum下载地址](https://github.com/greenplum-db/gpdb/releases)
+  - [install_pgpool_greenplum](https://github.com/ayee1616166/mpp_note/wiki/install_pgpool_greenplum)
+- Postgresql
+  - [install_postgresql](https://github.com/ayee1616166/mpp_note/wiki/install_postgresql)
+  - [plpython_postgresql](https://github.com/ayee1616166/mpp_note/wiki/plpython_postgresql)
+  - [plperl_postgresql](https://github.com/ayee1616166/mpp_note/wiki/plperl_postgresql)
+  - [备份与恢复](https://github.com/ayee1616166/mpp_note/wiki/备份与恢复_postgresql&&greenplum)
 - mongodb
   - [install_mongodb_linux](https://github.com/ayee1616166/mpp_note/wiki/install_mongodb_linux)
