@@ -5,26 +5,26 @@
 
 # CONFIGURE
 ```
->$ ./configure --prefix=/home/postgres/pgsqlX
+># ./configure --prefix=/home/postgres/pgsqlX
 ```
 
 # MAKE
 ```
->$ make
+># make
 ```
 
 # MAKE INSTALL
 ```
->$ make install
+># make install
 ```
 
 
 # 添加用户，设置目录权限  
 ```
->#adduser postgres
->#passwd  postgres
->#mkdir -p /home/postgres/data  
->#chown -R postgres:postgres /home/postgres/data
+># adduser postgres
+># passwd  postgres
+># mkdir -p /home/postgres/data  
+># chown -R postgres:postgres /home/postgres/data
 ```
 
 # 设置环境变量  
