@@ -7,3 +7,4 @@
   - [install_postgresql](https://github.com/ayee1616166/mpp_note/wiki/install_postgresql)
   - [plpython_postgresql](https://github.com/ayee1616166/mpp_note/wiki/plpython_postgresql)
   - [plperl_postgresql](https://github.com/ayee1616166/mpp_note/wiki/plperl_postgresql)
+  - [备份与恢复](https://github.com/ayee1616166/mpp_note/wiki/备份与恢复_postgresql&&greenplum)
