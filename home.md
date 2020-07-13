@@ -18,5 +18,6 @@
   - [备份与恢复](https://github.com/ayee1616166/mpp_note/wiki/备份与恢复_postgresql&&greenplum)
 - Mysql
   - [install_mysql_centos6.4](https://github.com/ayee1616166/mpp_note/wiki/install_mysql_centos6.4)
+  - [config_mysql_linux](https://github.com/ayee1616166/mpp_note/wiki/config_mysql_linux)
 - mongodb
   - [install_mongodb_linux](https://github.com/ayee1616166/mpp_note/wiki/install_mongodb_linux)
