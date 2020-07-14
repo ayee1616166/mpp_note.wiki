@@ -24,5 +24,6 @@
   - [DB2中文帮助文档](https://github.com/ayee1616166/mpp_note/blob/master/books/DB2中文帮助文档.pdf)
   - [install_db2_centos7.3](https://github.com/ayee1616166/mpp_note/wiki/install_db2_centos7.3)
   - [db2之新建表空间和数据库](https://blog.csdn.net/yixiayizi/article/details/8272437)
+  - [unlock_db2](https://github.com/ayee1616166/mpp_note/wiki/unlock_db2)
 - Mongodb
   - [install_mongodb_linux](https://github.com/ayee1616166/mpp_note/wiki/install_mongodb_linux)
