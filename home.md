@@ -12,7 +12,7 @@
   - [Greenplum下载地址](https://github.com/greenplum-db/gpdb/releases)
   - [install_pgpool_greenplum](https://github.com/ayee1616166/mpp_note/wiki/install_pgpool_greenplum)
 - Postgresql
-  - [install_postgresql](https://github.com/ayee1616166/mpp_note/wiki/install_postgresql)
+  - [install_postgresql_linux](https://github.com/ayee1616166/mpp_note/wiki/install_postgresql_linux)
   - [plpython_postgresql](https://github.com/ayee1616166/mpp_note/wiki/plpython_postgresql)
   - [plperl_postgresql](https://github.com/ayee1616166/mpp_note/wiki/plperl_postgresql)
   - [备份与恢复](https://github.com/ayee1616166/mpp_note/wiki/备份与恢复_postgresql&&greenplum)
