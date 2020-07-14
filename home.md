@@ -19,5 +19,7 @@
 - Mysql
   - [install_mysql_centos6.4](https://github.com/ayee1616166/mpp_note/wiki/install_mysql_centos6.4)
   - [config_mysql_linux](https://github.com/ayee1616166/mpp_note/blob/master/config_mysql_linux.md)
+- DB2
+  - [install_db2_centos7.3](https://github.com/ayee1616166/mpp_note/wiki/install_db2_centos7.3)
 - Mongodb
   - [install_mongodb_linux](https://github.com/ayee1616166/mpp_note/wiki/install_mongodb_linux)
