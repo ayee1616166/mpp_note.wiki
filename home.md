@@ -21,6 +21,7 @@
   - [config_mysql_linux](https://github.com/ayee1616166/mpp_note/blob/master/config_mysql_linux.md)
 - DB2
   - [db2基础入门](https://wizardforcel.gitbooks.io/tutorialspoint-db/db2/18.html)
+  - [DB2中文帮助文档](https://github.com/ayee1616166/mpp_note/blob/master/books/DB2中文帮助文档.pdf)
   - [install_db2_centos7.3](https://github.com/ayee1616166/mpp_note/wiki/install_db2_centos7.3)
 - Mongodb
   - [install_mongodb_linux](https://github.com/ayee1616166/mpp_note/wiki/install_mongodb_linux)
