@@ -15,6 +15,7 @@
   - [install_postgresql_linux](https://github.com/ayee1616166/mpp_note/wiki/install_postgresql_linux)
   - [plpython_postgresql](https://github.com/ayee1616166/mpp_note/wiki/plpython_postgresql)
   - [plperl_postgresql](https://github.com/ayee1616166/mpp_note/wiki/plperl_postgresql)
+  - [ha_patroni_postgresql](https://www.opsdash.com/blog/postgres-getting-started-patroni.html)
   - [备份与恢复](https://github.com/ayee1616166/mpp_note/wiki/备份与恢复_postgresql&&greenplum)
 - Mysql
   - [install_mysql_centos6.4](https://github.com/ayee1616166/mpp_note/wiki/install_mysql_centos6.4)
