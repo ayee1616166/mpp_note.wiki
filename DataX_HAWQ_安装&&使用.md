@@ -8,6 +8,13 @@ https://github.com/HashDataInc/DataX/blob/v1.0.4/userGuid.md
 ```
 CentOS Linux release 7.4.1708 (Core)
 ```
+# HAWQ版本
+```
+PostgreSQL 8.2.15 (Greenplum Database 4.2.0 build 1) 
+(HAWQ 2.4.0.0 build dev) on x86_64-unknown-linux-gnu, 
+compiled by GCC gcc (GCC) 4.8.5 20150623 (Red Hat 4.8.5-39) 
+compiled on Mar 28 2020 17:33:50
+```
 
 # 安装dataX
 ```
