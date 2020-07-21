@@ -6,7 +6,7 @@
   - [bash-4.2问题修复步骤](https://github.com/ayee1616166/mpp_note/wiki/linux-【bash-4.2-$】问题修复步骤)<br />
   - [upgrade_gcc_centos6.8](https://github.com/ayee1616166/mpp_note/wiki/upgrade_gcc_centos6.8)
 - HAWQ
-  - [dataX_hawq_安装&&使用](https://github.com/ayee1616166/mpp_note/wiki/dataX_hawq_安装&&使用)
+  - [DataX_HAWQ_安装&&使用](https://github.com/ayee1616166/mpp_note/wiki/DataX_HAWQ_安装&&使用)
 - Greenplum
   - [Greenplum开源文档](https://gp-docs-cn.github.io/docs/)
   - [Greenplum管理员手册(陈淼著)](https://github.com/ayee1616166/mpp_note/blob/master/books/Greenplum4.2.2管理员指南-2015修订版.pdf)
