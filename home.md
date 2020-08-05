@@ -14,6 +14,7 @@
   - [Greenplum下载地址](https://github.com/greenplum-db/gpdb/releases)
   - [install_pgpool_greenplum](https://github.com/ayee1616166/mpp_note/wiki/install_pgpool_greenplum)
   - [修复字典表三部曲_greenplum](https://github.com/ayee1616166/mpp_note/wiki/修复字典表三部曲_greenplum)
+  - [修改字典表的权限_greenplum](https://github.com/ayee1616166/mpp_note/wiki/修改字典表的权限_greenplum)
 - Postgresql
   - [install_postgresql_linux](https://github.com/ayee1616166/mpp_note/wiki/install_postgresql_linux)
   - [plpython_postgresql](https://github.com/ayee1616166/mpp_note/wiki/plpython_postgresql)
