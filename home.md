@@ -15,6 +15,7 @@
   - [install_pgpool_greenplum](https://github.com/ayee1616166/mpp_note/wiki/install_pgpool_greenplum)
   - [修复字典表三部曲_greenplum](https://github.com/ayee1616166/mpp_note/wiki/修复字典表三部曲_greenplum)
   - [修改字典表的权限_greenplum](https://github.com/ayee1616166/mpp_note/wiki/修改字典表的权限_greenplum)
+  - [非管理员用户无法创建外部表解决方案_greenplum](https://github.com/ayee1616166/mpp_note/wiki/非管理员用户无法创建外部表解决方案_greenplum)
 - Postgresql
   - [install_postgresql_linux](https://github.com/ayee1616166/mpp_note/wiki/install_postgresql_linux)
   - [plpython_postgresql](https://github.com/ayee1616166/mpp_note/wiki/plpython_postgresql)
