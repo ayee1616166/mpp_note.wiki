@@ -2,7 +2,7 @@
 # 1.修改master的配置文件,添加下面的内容:
 ```
 gp_external_enable_exec = on       # enable external tables with EXECUTE.
-gp_external_grant_privileges = on  #enable create http/gpfdist for non su's
+gp_external_grant_privileges = on  # enable create http/gpfdist for non su's
 ```
 
 # 2.重启GPDB集群即可
